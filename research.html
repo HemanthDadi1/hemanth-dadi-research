@@ -23,22 +23,20 @@
 <p class="lead">A prediction interval is only useful for a maintenance decision if its stated reliability holds for the engine being decided on. I test whether it does, using NASA's C-MAPSS turbofan data under changing operating conditions.</p>
 
 <div class="card">
-<p class="meta">Under review · International Journal of Prognostics and Health Management</p>
-<h3>Pooled coverage hides engine-level failures of conformal RUL intervals: Engine heterogeneity, operating-condition shift and predictor design on C-MAPSS</h3>
+<p class="meta">Under review · Journal of Risk and Reliability (SAGE)</p>
+<h3>Which prediction interval should a maintenance planner use? Engine-level reliability and failure cost of conformal remaining useful life intervals</h3>
 <ul>
-<li>Pooled coverage hides unit-level failure: 82% coverage against an 80% target, while 10 of 24 test engines fell below it (worst engine 45%).</li>
-<li>I propose Balanced Engine CQR, a calibration rule applied engine by engine. Under two operating-condition shifts it held 91 to 92% coverage and cut under-covered engines from 23 of 38 to 8 and 7.</li>
-<li>Width-matched baselines show the gain comes from wider intervals. That is a cost-versus-reliability trade-off for maintenance planning, not a free improvement.</li>
-<li>Remaining failures trace to point-prediction error in mid-life. Engine coverage correlates with engine error (r = −0.95 and −0.85). Findings replicate on FD002.</li>
-<li>Changing only the input window from 30 to 60 cycles, under-covered engines fell in 9 of 10 seed pairs under shift (sign test p ≈ 0.004), but single-seed results pointed both ways.</li>
-<li>While writing it I found that my earlier results had overstated the improvement by 1.7 to 6.6 times, and I report the corrected estimates.</li>
+<li>Pooled coverage hides unit-level failure: conformalized quantile regression met its 80% target (82.6%), yet 11 of 24 test engines were covered less than 80% of the time.</li>
+<li>An engine-level calibration rule, Balanced Engine CQR, cut that from 11 engines to 5, and from 21 to 24 down to 10 or 11 of 38 under two operating-condition shifts. Equal-width baselines show the gain comes from wider intervals.</li>
+<li>I priced that width in maintenance terms (21 to 24 more cycles of lost life per engine) and showed that a threshold chosen from the failure cost on calibration engines works for moderate costs.</li>
+<li>Under-coverage traces to mid-life prediction error (r = −0.87 to −0.95). An unshifted control showed that most of the apparent loss under shift came from comparing different engines. The engine-level pattern replicates on FD002.</li>
 </ul>
-<p><a href="https://github.com/HemanthDadi1/fd004-degradation-aware-rul">Code and results</a></p>
+<p><a href="https://github.com/HemanthDadi1/conformal-rul-engine-level/blob/main/paper/preprint.pdf">Preprint</a> · <a href="https://github.com/HemanthDadi1/conformal-rul-engine-level">Code</a></p>
 </div>
 
 <div class="card">
 <p class="meta">In preparation</p>
-<h3>Trajectory-conditional conformal prediction intervals for engine-level reliability in remaining useful life estimation</h3>
+<h3>Engine-level reliability of conformal remaining useful life intervals: the role of predictor inputs</h3>
 </div>
 
 <h2>Method</h2>
